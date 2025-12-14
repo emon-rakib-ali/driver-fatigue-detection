@@ -1,11 +1,16 @@
 # Driver Fatigue Detection
 
-This repository contains an academic research project focused on detecting driver fatigue and emotional states using machine learning techniques.
+This repository contains a research project on detecting driver fatigue and related emotional states using machine learning and computer vision techniques.
+
+## Key Focus
+- AI and pattern analysis from sensor/vision data
+- Research experiments and prototype work
 
 ## Technologies
 - Python
 - OpenCV
-- Machine Learning
+- NumPy, Neurokit2, Pandas
+- Machine learning experiments
 
 ## Status
-This project is under research and development.
+This project is under active research and continuous development.
